@@ -1,2 +1,13 @@
-# .github
-AlephN is an independent technology initiative developing public licensing frameworks, technical standards, and open research methodologies to protect scientific freedom, independent evaluation, and reciprocal innovation.
+# AlephN organization profile
+
+GitHub displays [profile/README.md](profile/README.md) on the [organization page](https://github.com/alephn-org). Keep the public description in sync with [About AlephN](https://alephn.org/about/).
+
+| Field | Value |
+| --- | --- |
+| Name | AlephN |
+| Bio | Independent technology initiative building research tools, open technical specifications and public licenses. Knowledge without bounds. |
+| Website | https://alephn.org |
+| Public email | contact@alephn.org |
+| Avatar | [Aleph with a subscript n](profile/avatar.png) |
+
+Use the [RFC process](https://alephn.org/rfc/) for substantive changes to public guidance. Keep release texts in the [licenses repository](https://github.com/alephn-org/licenses).

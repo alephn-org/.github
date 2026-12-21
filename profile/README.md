@@ -1,27 +1,28 @@
 # AlephN
 
-**Knowledge without bounds.**
+**Independent Technology Initiative** · [alephn.org](https://alephn.org)
 
-AlephN is an independent technology initiative developing public licensing frameworks, technical standards, and open research methodologies to protect scientific freedom, independent evaluation, and reciprocal innovation.
+AlephN develops software, publishes technical research and maintains public licenses. We document how results were obtained so others can check the evidence, repeat the work and extend it.
 
-> *Safety must protect against harm, not against competition.*
+## Research and publications
 
----
+- [Energy in a simulated spring](https://alephn.org/research/oscillator/) compares two integration methods against an exact solution. Adjust the time step and download the results.
+- [AlephN Pairs](https://github.com/alephn-org/website/tree/main/tools/pairs) analyzes matched trials. The [evaluation protocol](https://alephn.org/research/evaluation/) explains which observations to record and how to handle missing data.
+- [License selection guide](https://alephn.org/licenses/choose/) compares terms for software, hardware designs, publications and data. The [AlephN Reciprocal License](https://alephn.org/licenses/arl-1.0) permits commercial and proprietary development by eligible users. It is source-available and has no OSI approval. The [adoption guide](https://alephn.org/guide/#apply) includes shell and Windows scripts.
 
-### Core Publications & Repositories
+## Find a repository
 
-- **[`licenses`](https://github.com/alephn-org/licenses)** — Authoritative texts, adoption guides, and templates for the **AlephN Reciprocal License (ARL-1.0)**.
-- **[`rfcs`](https://github.com/alephn-org/rfcs)** — Public Requests for Comments, design rationale, and open community review.
-- **[`website`](https://github.com/alephn-org/website)** — Source code and static publications for [alephn.org](https://alephn.org).
+| Repository | What you can do there |
+| --- | --- |
+| [website](https://github.com/alephn-org/website) | Run the site locally, inspect an experiment or check the license comparison data. |
+| [licenses](https://github.com/alephn-org/licenses) | Get the versioned English terms, checksums and adoption examples. |
+| [rfcs](https://github.com/alephn-org/rfcs) | Read design choices, unresolved risks and the review procedure. |
+| [.github](https://github.com/alephn-org/.github) | Review this organization profile. |
 
-### Core Principles
+## Take part
 
-1. **Entity-Level Eligibility** — Licensing conditions apply consistently at the legal-entity level.
-2. **Research Reciprocity** — Independent research, benchmarking, and reproducibility testing must remain protected.
-3. **Competitive Neutrality** — Publicly licensed work should not subsidize unilateral anti-competitive restrictions.
-4. **Limited Safety Exceptions** — Restrictions must be specific, demonstrable, proportionate, and transparent.
-5. **Capability Transparency** — Material reductions in advertised model capabilities should not be concealed.
+Use [RFC Discussions](https://github.com/alephn-org/rfcs/discussions) for public review of proposals, methods and interpretations. Bring a reproducible example or a counterexample. The first [design record](https://alephn.org/rfc/0001/) asks what evidence could show that two affiliated teams operate independently.
 
----
+Each project decides what rights it can license. AlephN publishes criteria and methods. It has no authority to adjudicate disputes on behalf of other projects.
 
-**Website:** [alephn.org](https://alephn.org) · **License:** [ARL-1.0](https://alephn.org/licenses/arl-1.0) · **Contact:** contact@alephn.org
+[About](https://alephn.org/about/) · [Governance](https://alephn.org/governance/) · [contact@alephn.org](mailto:contact@alephn.org)
